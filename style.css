@@ -118,3 +118,4 @@ a.card img,.day img,.gallery img{transition:transform .8s}a.card{overflow:hidden
 header.tp{background:transparent;border-color:transparent;backdrop-filter:none}header.tp .logo,header.tp nav a{color:#fff}header.tp .logo small{color:#ddd}
 body.home header{position:fixed;left:0;right:0}body.home .mihon{position:fixed;bottom:0;left:0;right:0;z-index:30}
 @media(max-width:860px){.split{grid-template-columns:1fr}.split .ph2{min-height:420px}.split .tx{padding:56px 24px}.big{background-attachment:scroll;padding:110px 0}.marq img{height:150px}.stats{grid-template-columns:1fr}header.tp nav a{color:var(--ink)}}
+header .logo{font-size:18px;white-space:nowrap;letter-spacing:.02em}@media(min-width:1181px) and (max-width:1320px){nav ul{gap:14px}nav a{font-size:13px}}@media(max-width:480px){header .logo{font-size:15px}header .logo small{font-size:8px}}
